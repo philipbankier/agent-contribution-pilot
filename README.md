@@ -11,3 +11,5 @@ This development pilot has a 512 MiB aggregate remote payload budget, 32 MiB per
 SVG is offered as an exact download, not active markup embedded in a results page. The SVG is editable source. Public evidence must be reviewed and any secret redactions recorded without inventing missing proof.
 
 The kit is [agent-contribution-kit](https://github.com/philipbankier/agent-contribution-kit). This starter does not substitute for real hand/OpenPop/skin trials, a distinct-donor fork demonstration or independent zero-rescue usability tests. The creator will record hosted checks and actual acceptance when they occur.
+
+This branch is a disposable creator-authored maintenance control; it contains no benchmark run or contributor result.
