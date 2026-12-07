@@ -1,0 +1,11 @@
+{
+  "baseline_custody": "full_source",
+  "evaluation_owner": "philipbankier",
+  "next_action": "Verify the released kit, public repository, workflows and protected branch before opening contributions.",
+  "notes": "Approved MIT/public starter pilot. Aggregate retained remote budget 512 MiB; at most three coordinated whole attempts, each reviewed and declared at no more than 180 seconds. Hosted setup and distinct-donor flow still need verification.",
+  "redistribution_confirmed": true,
+  "resource_readiness": "engineering_allowance",
+  "schema_version": 1,
+  "status": "configured_not_verified",
+  "storage_budget_bytes": 536870912
+}

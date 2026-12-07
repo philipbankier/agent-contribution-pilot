@@ -1,0 +1,30 @@
+{
+  "description": "A small whole-attempt SVG benchmark. Preserve useful failures and verify evidence separately from creative quality.",
+  "id": "agent-contribution-pilot",
+  "kit_version": "0.1.0-dev.3",
+  "limits": {
+    "archive_entries": 100000,
+    "artifact_count": 128,
+    "artifact_total_bytes": 33554432,
+    "contributor_note_bytes": 65536,
+    "expanded_bytes": 67108864,
+    "native_export_bytes": 16777216,
+    "ndjson_line_bytes": 16777216,
+    "part_count": 128,
+    "part_size_bytes": 1048576,
+    "submission_bytes": 1048576
+  },
+  "maintainers": [
+    "philipbankier"
+  ],
+  "publication": {
+    "blinding_policy": "unblinded",
+    "site_title": "Agent contribution pilot"
+  },
+  "repository": "philipbankier/agent-contribution-pilot",
+  "schema_version": 1,
+  "tasks": [
+    "tasks/impossible-sculpture/desktop-v2/task.json"
+  ],
+  "title": "Agent contribution pilot"
+}

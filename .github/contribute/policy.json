@@ -1,0 +1,15 @@
+{
+  "advisory_workflow_path": ".github/workflows/contribution-notification.yml",
+  "maintenance_checks": [
+    {
+      "app_id": 15368,
+      "name": "Pilot configuration",
+      "workflow_id": 444748658
+    }
+  ],
+  "max_changed_files": 300,
+  "repository": "philipbankier/agent-contribution-pilot",
+  "required_status_app_id": 15368,
+  "required_status_context": "contribution/admission",
+  "validator_workflow_path": ".github/workflows/contribution-validation.yml"
+}

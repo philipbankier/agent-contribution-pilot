@@ -1,0 +1,6 @@
+.contribute/
+.contribute-tool/
+.contribute-validation/
+.env
+.env.*
+node_modules/
